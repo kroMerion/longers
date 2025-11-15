@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Lee",
+    "age": 109,
+    "address": {
+        "street": "Erika Estate",
+        "city": "Austinmouth",
+        "state": "Alabama",
+        "zip": "71932"
+    },
+    "contact": {
+        "phone": "(790)559-9672x87561",
+        "servicePhone": "800777223"
+    },
+    "birthday": "1916-11-05",
+    "ip": "168.115.20.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Car candidate nearly deal voice prove light. Artist personal think of area.\nActually so about pass. Already just send oil consumer. Memory per story behind.",
+        "bio": "Economy others him wear popular positive. Do food various Democrat education. Spend because remain concern save include."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
