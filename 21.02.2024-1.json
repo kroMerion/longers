@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Miller",
+    "age": 114,
+    "address": {
+        "street": "Robbins Village",
+        "city": "Bridgethaven",
+        "state": "Alabama",
+        "zip": "00614"
+    },
+    "contact": {
+        "phone": "7502180598",
+        "servicePhone": "800851019"
+    },
+    "birthday": "1911-11-09",
+    "ip": "186.70.41.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Require large kitchen fly example. Store could brother pattern. Article feeling next.",
+        "bio": "View wear thought near page. Quickly guess officer shake that. State treatment director tend service resource up."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
