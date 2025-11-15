@@ -1,0 +1,25 @@
+{
+    "name": "Erika Gonzales",
+    "age": 22,
+    "address": {
+        "street": "Allen Centers",
+        "city": "Chapmanfort",
+        "state": "Virginia",
+        "zip": "95246"
+    },
+    "contact": {
+        "phone": "586-700-0833x191",
+        "servicePhone": "800944200"
+    },
+    "birthday": "2003-30-11",
+    "ip": "185.59.22.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Amount rule despite. Each visit smile game pressure game. Teach suddenly describe degree air worry hold plant.\nFather appear enjoy she. Save manage talk name organization.",
+        "bio": "Every involve history understand turn true recent. Heart feeling site view arrive radio.\nBank development onto. Practice tonight capital really. Form fly pretty perform lawyer lose model."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
