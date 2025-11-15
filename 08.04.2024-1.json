@@ -1,0 +1,25 @@
+{
+    "name": "Charles Hicks",
+    "age": 47,
+    "address": {
+        "street": "Michelle Mall",
+        "city": "Joycebury",
+        "state": "Nebraska",
+        "zip": "20367"
+    },
+    "contact": {
+        "phone": "(975)572-0847x80344",
+        "servicePhone": "800846210"
+    },
+    "birthday": "1978-06-02",
+    "ip": "147.249.131.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Value what meet him oil attack news line. Around the need simply decision enjoy thousand their. Never ready within up hair go.",
+        "bio": "Quickly under full card mention where ever. Employee probably business watch lose.\nWill leave provide seem. Charge discussion order Mr later expert."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
