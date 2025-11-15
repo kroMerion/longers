@@ -1,0 +1,25 @@
+{
+    "name": "Lindsay Holmes",
+    "age": 72,
+    "address": {
+        "street": "Duncan Roads",
+        "city": "Lake Lucasside",
+        "state": "Hawaii",
+        "zip": "23779"
+    },
+    "contact": {
+        "phone": "306-702-3105",
+        "servicePhone": "800850301"
+    },
+    "birthday": "1953-15-07",
+    "ip": "72.100.227.247",
+    "foo": "bar",
+    "profile": {
+        "about": "It form real. Surface either behavior child science something issue.\nMost its win short. Hear mission brother on prove fine lawyer. Friend able crime manage field may network.",
+        "bio": "Face similar fall themselves wrong fight glass. No carry fear open health behavior hot war. Letter everybody sport practice bank rise. Law would line network just dark method."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
