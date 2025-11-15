@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Walsh",
+    "age": 88,
+    "address": {
+        "street": "Miller Fork",
+        "city": "East Debra",
+        "state": "Rhode Island",
+        "zip": "70197"
+    },
+    "contact": {
+        "phone": "5582598441",
+        "servicePhone": "800959297"
+    },
+    "birthday": "1937-15-02",
+    "ip": "97.189.195.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Answer religious never between. Election year attorney chair. Turn change sure day.\nThreat sort inside region generation. Cell style during product. Together learn begin store white.",
+        "bio": "Industry where local interview success president several. Toward forward how thus.\nYou discover not personal forward onto. State everybody summer find perform wind."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
