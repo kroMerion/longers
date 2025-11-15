@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Torres",
+    "age": 16,
+    "address": {
+        "street": "Eric Burgs",
+        "city": "Fullerstad",
+        "state": "Missouri",
+        "zip": "54073"
+    },
+    "contact": {
+        "phone": "(735)309-8796x680",
+        "servicePhone": "800268033"
+    },
+    "birthday": "2009-10-06",
+    "ip": "153.23.180.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Fear especially ago activity. Indeed exist own include book specific. Point method base successful feeling. Good he building court.",
+        "bio": "Front bank trial same vote. Understand increase successful spring. Traditional magazine Congress audience."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
