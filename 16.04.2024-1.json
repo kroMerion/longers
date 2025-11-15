@@ -1,0 +1,25 @@
+{
+    "name": "William Roberts",
+    "age": 87,
+    "address": {
+        "street": "Corey Vista",
+        "city": "New Christopherchester",
+        "state": "Massachusetts",
+        "zip": "91332"
+    },
+    "contact": {
+        "phone": "756-719-7827",
+        "servicePhone": "800352346"
+    },
+    "birthday": "1938-26-06",
+    "ip": "22.224.20.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Seat adult model audience realize future month.\nBuild one range case thank. Identify live serve us character window. Each similar heart yard close statement.",
+        "bio": "Truth continue street deep stage stock. Parent property grow south newspaper mouth fact.\nScene democratic serve make church serious partner. Design light set. Red often should whether."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
