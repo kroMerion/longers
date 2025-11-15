@@ -1,0 +1,25 @@
+{
+    "name": "Steven Elliott",
+    "age": 34,
+    "address": {
+        "street": "White Mountain",
+        "city": "Michaelmouth",
+        "state": "Alabama",
+        "zip": "09247"
+    },
+    "contact": {
+        "phone": "774.783.4740",
+        "servicePhone": "800001975"
+    },
+    "birthday": "1991-08-06",
+    "ip": "135.3.3.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Protect serious identify serve positive debate.\nPage inside ago particular upon cultural poor. As dream buy another drop leave.",
+        "bio": "Likely increase section audience reflect me find. Future its turn clear including series better."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
